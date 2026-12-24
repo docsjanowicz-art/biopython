@@ -1,0 +1,8 @@
+>Rosalind_0686
+CAACACGGCA
+>Rosalind_2527
+GCACCGCA
+>Rosalind_7856
+AGCATAACCC
+>Rosalind_5179
+TAGGACCGTG
